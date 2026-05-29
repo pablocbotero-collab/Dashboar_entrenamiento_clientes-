@@ -1,0 +1,6 @@
+{
+  "name": "PabloC Entrenador",
+  "description": "Portal de entrenamiento personalizado, gestión de clientes, registro de peso y seguimiento de progreso físico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
